@@ -1,0 +1,25 @@
+{
+  "name": "portwood-docgen-starter",
+  "version": "1.0.0",
+  "description": "A programmatic approach to authoring Portwood DocGen templates using Node.js and docx-js",
+  "main": "build_template.js",
+  "scripts": {
+    "build": "node build_template.js",
+    "lint": "node docgen-template-lint.js ./output/template.docx",
+    "example:fields": "node examples/01_basic_fields.js",
+    "example:loop": "node examples/02_simple_loop.js",
+    "example:nested": "node examples/03_stacked_nested_loop.js",
+    "example:image": "node examples/04_with_image.js"
+  },
+  "keywords": [
+    "salesforce",
+    "portwood",
+    "docgen",
+    "docx",
+    "template"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.0.0"
+  }
+}
